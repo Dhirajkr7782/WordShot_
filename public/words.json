@@ -1,0 +1,11 @@
+[
+  { "id": 1, "wordValue": "JAVASCRIPT" },
+  { "id": 2, "wordValue": "DEVELOPER" },
+  { "id": 3, "wordValue": "ALGORITHM" },
+  { "id": 4, "wordValue": "REACT" },
+  { "id": 5, "wordValue": "HANGMAN" },
+  { "id": 6, "wordValue": "ASYNC AWAIT" },
+  { "id": 7, "wordValue": "NODE JS" },
+  { "id": 8, "wordValue": "COMPONENT" },
+  { "id": 9, "wordValue": "STATE MANAGEMENT" }
+]
